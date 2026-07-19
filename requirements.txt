@@ -1,0 +1,10 @@
+tensorflow
+scikit-learn
+xgboost
+streamlit
+plotly
+pandas
+numpy
+joblib
+requests
+beautifulsoup4
